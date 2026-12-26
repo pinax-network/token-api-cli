@@ -5,7 +5,7 @@
     "": {
       "name": "@pinax/token-api-cli",
       "dependencies": {
-        "@pinax/token-api": "^0.1.3",
+        "@pinax/api": "0.4.0",
         "commander": "^14.0.2",
         "dotenv": "^17.2.3",
       },
@@ -35,7 +35,7 @@
 
     "@biomejs/cli-win32-x64": ["@biomejs/cli-win32-x64@2.3.8", "", { "os": "win32", "cpu": "x64" }, "sha512-RguzimPoZWtBapfKhKjcWXBVI91tiSprqdBYu7tWhgN8pKRZhw24rFeNZTNf6UiBfjCYCi9eFQs/JzJZIhuK4w=="],
 
-    "@pinax/token-api": ["@pinax/token-api@0.1.3", "", { "dependencies": { "openapi-fetch": "^0.13.0" } }, "sha512-q2cndgvKCkNbthSZAneOorGdw9JbT6NBVpixMg8Gvlkp6BT/+9uBC/o9ydHVGlrk2iqz21eFIG6KsgwL/mgOpA=="],
+    "@pinax/api": ["@pinax/api@0.4.0", "", { "dependencies": { "openapi-fetch": "^0.13.0" } }, "sha512-nekhdbSGHqizX+XUpCIVjSzJjBegXYVB+grHgo0eo+NuxkxfIHuL4pT1UlwkQqlpbTyQNp9KOoHJi6GHK01UMw=="],
 
     "@types/node": ["@types/node@24.10.1", "", { "dependencies": { "undici-types": "~7.16.0" } }, "sha512-GNWcUTRBgIRJD5zj+Tq0fKOJ5XZajIiBroOF0yvj2bSU1WvNdYS/dn9UxwsujGW4JX06dnHyjV2y9rRaybH0iQ=="],
 

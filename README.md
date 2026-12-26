@@ -18,19 +18,17 @@ The `@pinax/token-api-cli` provides a CLI for the [Pinax API](https://app.pinax.
 
 ### Supported Networks
 
-The SDK provides typed chain constants for type-safe network selection:
-
-- **EVM Chains**: Ethereum, ArbitrumOne, Unichain, Base, Optimism, Polygon, BNB Chain & Avalanche.
+- **EVM Chains**: Ethereum, Arbitrum One, Unichain, Base, Optimism, Polygon, BNB Chain, Avalanche & HyperEVM.
 - **Solana**: Mainnet.
-- **Tron**: Mainnet.
+
+Run `token-api monitoring networks` for the current list.
 
 ## Authentication
 
-Create a JWT at [app.pinax.network/keys](https://app.pinax.network/keys), then set it together with the Pinax API address:
+Create a JWT at [app.pinax.network/keys](https://app.pinax.network/keys), then set it:
 
 ```bash
 export TOKENAPI_KEY="your-jwt"
-export TOKEN_API_BASE_URL="https://api.pinax.network"
 ```
 
 Existing JWTs issued by The Graph Market still work.
@@ -40,7 +38,7 @@ Existing JWTs issued by The Graph Market still work.
 | Variable | Description |
 |----------|-------------|
 | `TOKENAPI_KEY` | API Token (Authentication JWT) |
-| `TOKEN_API_BASE_URL` | Base URL of the API. Set it to `https://api.pinax.network` |
+| `TOKEN_API_BASE_URL` | Base URL of the API (default: `https://api.pinax.network`) |
 
 ## CLI Usage
 
@@ -48,17 +46,7 @@ The SDK includes a command-line interface for quick access to the Token API.
 
 ### Installation
 
-After installing the package globally, you can use the CLI directly:
-
-```bash
-npm install -g @pinax/token-api-cli
-```
-
-or call `npmx` without global install:
-
-```bash
-npx @pinax/token-api-cli evm tokens transfers --network mainnet --limit 10
-```
+The CLI is not published on npm. [Build it from source](#building-from-source), then run `./dist/cli.mjs` in place of `token-api` in the commands below.
 
 ### Commands
 
@@ -74,9 +62,6 @@ token-api evm dexs swaps --network mainnet --limit 10
 
 # SVM (Solana) token transfers
 token-api svm tokens transfers --network solana --limit 10
-
-# TVM (Tron) token transfers
-token-api tvm tokens transfers --network tron --limit 10
 
 # Monitoring commands
 token-api monitoring health
@@ -126,7 +111,7 @@ bun run build
 
 - [Pinax API documentation](https://app.pinax.network/docs/api)
 - [API keys](https://app.pinax.network/keys) - Create a JWT
-- [Token API Repository](https://github.com/pinax-network/token-api)
+- [Pinax API SDK](https://github.com/pinax-network/pinax-api-sdk)
 
 ## License
 
