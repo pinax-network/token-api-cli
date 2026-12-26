@@ -7,7 +7,7 @@
 
 ## Overview
 
-The `@pinax/token-api-cli` provides a CLI for [The Graph's Token API](https://thegraph.com/docs/en/token-api/quick-start/). Access blockchain token information including:
+The `@pinax/token-api-cli` provides a CLI for the [Pinax API](https://app.pinax.network/docs/api) (formerly the Token API). Access blockchain token information including:
 
 - **Token Transfers** - ERC-20 and native token transfers
 - **DEX Swaps** - Uniswap and other DEX swap events
@@ -24,12 +24,23 @@ The SDK provides typed chain constants for type-safe network selection:
 - **Solana**: Mainnet.
 - **Tron**: Mainnet.
 
+## Authentication
+
+Create a JWT at [app.pinax.network/keys](https://app.pinax.network/keys), then set it together with the Pinax API address:
+
+```bash
+export TOKENAPI_KEY="your-jwt"
+export TOKEN_API_BASE_URL="https://api.pinax.network"
+```
+
+Existing JWTs issued by The Graph Market still work.
+
 ## Supported environment variables
 
 | Variable | Description |
 |----------|-------------|
 | `TOKENAPI_KEY` | API Token (Authentication JWT) |
-| `TOKEN_API_BASE_URL` | Custom base URL for the Token API |
+| `TOKEN_API_BASE_URL` | Base URL of the API. Set it to `https://api.pinax.network` |
 
 ## CLI Usage
 
@@ -113,8 +124,8 @@ bun run build
 
 ## Related Resources
 
-- [Token API Documentation](https://thegraph.com/docs/en/token-api/quick-start/)
-- [The Graph Market](https://thegraph.market) - Get your API key
+- [Pinax API documentation](https://app.pinax.network/docs/api)
+- [API keys](https://app.pinax.network/keys) - Create a JWT
 - [Token API Repository](https://github.com/pinax-network/token-api)
 
 ## License
